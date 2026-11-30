@@ -1,0 +1,15 @@
+C:\Users\hugoj\source\repos\GDV_InventorySystem\GDV_InventorySystem\bin\Debug\net10.0\GDV_InventorySystem.exe
+C:\Users\hugoj\source\repos\GDV_InventorySystem\GDV_InventorySystem\bin\Debug\net10.0\GDV_InventorySystem.deps.json
+C:\Users\hugoj\source\repos\GDV_InventorySystem\GDV_InventorySystem\bin\Debug\net10.0\GDV_InventorySystem.runtimeconfig.json
+C:\Users\hugoj\source\repos\GDV_InventorySystem\GDV_InventorySystem\bin\Debug\net10.0\GDV_InventorySystem.dll
+C:\Users\hugoj\source\repos\GDV_InventorySystem\GDV_InventorySystem\bin\Debug\net10.0\GDV_InventorySystem.pdb
+C:\Users\hugoj\source\repos\GDV_InventorySystem\GDV_InventorySystem\obj\Debug\net10.0\GDV_InventorySystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hugoj\source\repos\GDV_InventorySystem\GDV_InventorySystem\obj\Debug\net10.0\GDV_InventorySystem.AssemblyInfoInputs.cache
+C:\Users\hugoj\source\repos\GDV_InventorySystem\GDV_InventorySystem\obj\Debug\net10.0\GDV_InventorySystem.AssemblyInfo.cs
+C:\Users\hugoj\source\repos\GDV_InventorySystem\GDV_InventorySystem\obj\Debug\net10.0\GDV_InventorySystem.csproj.CoreCompileInputs.cache
+C:\Users\hugoj\source\repos\GDV_InventorySystem\GDV_InventorySystem\obj\Debug\net10.0\GDV_InventorySystem.dll
+C:\Users\hugoj\source\repos\GDV_InventorySystem\GDV_InventorySystem\obj\Debug\net10.0\refint\GDV_InventorySystem.dll
+C:\Users\hugoj\source\repos\GDV_InventorySystem\GDV_InventorySystem\obj\Debug\net10.0\GDV_InventorySystem.pdb
+C:\Users\hugoj\source\repos\GDV_InventorySystem\GDV_InventorySystem\obj\Debug\net10.0\GDV_InventorySystem.genruntimeconfig.cache
+C:\Users\hugoj\source\repos\GDV_InventorySystem\GDV_InventorySystem\obj\Debug\net10.0\ref\GDV_InventorySystem.dll
+C:\Users\hugoj\source\repos\GDV_InventorySystem\GDV_InventorySystem\obj\Debug\net10.0\GDV_Inve.F137AF0F.Up2Date
